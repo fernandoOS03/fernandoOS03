@@ -131,10 +131,3 @@ enfoque    : Backend · IA · Nube
 
 ---
 
-<div align="center">
-
-```
-// construyendo sistemas para mejorar el mundo.
-```
-
-</div>
